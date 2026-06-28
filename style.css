@@ -1,0 +1,433 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header */
+.header {
+    background: #C2EFD4;
+}
+
+.nav {
+    width: 100%;
+    height: 150px;
+    margin: 0;
+    padding: 20px !important;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.Rivo {
+    margin-left: -100px;
+    margin-top: 15px;
+}
+
+.nav-links {
+    margin-top: 17px;
+}
+
+.links-a {
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+}
+
+a {
+    margin-left: 60px;
+    font-weight: 100 !important;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 20px !important;
+    text-decoration: none;
+    color: #224F34;
+}
+
+a:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.logo {
+    height: 40px;
+    margin-top: 17px;
+    margin-right: -220px;
+}
+
+.logo img {
+    width: 33px;
+    height: auto;
+}
+
+.logo img:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.btn button {
+    background-color: transparent;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border: 2px solid #224F34;
+    color: #224F34;
+    font-weight: 500 !important;
+    font-size: 19px !important;
+    padding: 3px;
+    width: 120px;
+    height: 39px;
+    margin-top: 10px;
+    margin-right: -500px;
+}
+
+.btn button:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 10px #224F34;
+}
+
+/* Hero-Section */
+.main-container {
+    display: flex;
+    justify-content: space-around;
+}
+
+.inner-1 {
+    margin-top: 90px;
+    width: 450px;
+    height: 280px;
+}
+
+.inner-1-img {
+    width: 500px;
+    height: auto;
+}
+
+.inner-1 h4 {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 500 !important;
+    font-size: 20px;
+    color: #224F34;
+    line-height: 35px;
+    margin-top: 30px;
+}
+
+.hearo-sec-img {
+    border-radius: 110px;
+    margin-top: 60px;
+    width: 420px !important;
+    height: auto !important;
+}
+
+.hearo-sec-img:hover {
+    transform: translateY(-5px);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    box-shadow: 0 30px 50px #224F34;
+}
+
+.btn-2 {
+    color: #224F34;
+    padding: 3px;
+    margin-top: 50px;
+}
+
+.btn-2 button {
+    width: 180px !important;
+    height: 50px;
+    border: none;
+    color: white;
+    background-color: #224F34;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-weight: 200 !important;
+    font-size: 14px !important;
+    box-shadow: 0 20px 50px #224F34;
+
+}
+
+.btn-2 button:hover {
+    transform: translateY(-5px);
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+/* Best Selling */
+.heading-2 {
+    margin-top: 90px;
+    height: 200px;
+}
+
+.heading-2 h1 {
+    font-weight: 900 !important;
+    margin-left: 600px;
+    font-size: 50px;
+    color: #224F34;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.heading-2 h4 {
+    margin-left: 400px;
+    margin-top: 20px;
+    font-weight: 400 !important;
+    font-size: 20px;
+    color: #224F34;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.cards {
+    display: flex;
+    justify-content: space-around;
+}
+
+.card {
+    background: #C2EFD4;
+    width: 330px;
+    height: auto;
+}
+
+.card:hover {
+    transform: translateY(-9px);
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 20px 40px #224F34;
+
+}
+
+.card-image {
+    width: 330px !important;
+    height: auto !important;
+}
+
+.text {
+    margin-top: 20px;
+}
+
+.p-1 {
+    margin-left: 50px;
+    color: black;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    font-weight: 900 !important;
+}
+
+.span-1 {
+    color: #224F34;
+}
+
+.p-2 {
+    margin-top: 10px;
+    margin-left: 100px;
+    color: grey;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 17px;
+    font-weight: 900 !important;
+}
+
+.btn-3 button {
+    padding: 10px;
+    background-color: transparent;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    border: 2px solid #224F34;
+    color: #224F34;
+    font-weight: 500 !important;
+    font-size: 19px !important;
+    width: 160px;
+    height: 48px;
+    margin-top: 100px;
+    margin-left: 700px;
+}
+
+.btn-3 button:hover {
+    transform: translateY(-5px);
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 10px #224F34 ;
+}
+
+/* Our products */
+.eight-cards {
+    margin-left: 60px;
+    display: flex;
+    gap: 20px;
+}
+
+.links-a-2 {
+    margin-left: 300px;
+    margin-top: 30px;
+    width: 800px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.sec-2 {
+    width: 330px;
+    height: auto;
+}
+
+.sec-2 img {
+    width: 330px !important;
+    height: auto !important;
+}
+
+.seconed-img {
+    background-color: #9c929d4f;
+    width: 300px;
+    height: auto;
+}
+
+.seconed-img img {
+    width: 310px !important;
+    height: auto !important;
+}
+
+.third-img img {
+    width: 350px !important;
+    height: auto !important;
+}
+
+.sec-2:hover {
+    transform: translateY(-9px);
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 20px 40px #224F34;
+
+}
+
+.seconed-img:hover {
+        transform: translateY(-9px);
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 20px 40px #224F34;
+}
+
+.third-img:hover {
+    transform: translateY(-9px);
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 20px 40px #224F34;
+}
+
+.eight-card {
+    margin-left: 60px;
+    margin-top: 100px;
+    display: flex;
+    gap: 20px;
+}
+
+#card-image {
+    width: 330px !important;
+    height: auto;
+}
+
+#card-image-8 {
+    background-color: #9c929d4f;
+}
+
+/* Exclusive offer */
+.Exclusive-offer {
+    padding: 120px !important;
+    margin-top: 120px !important;
+    width: 100%;
+}
+
+#inner-div {
+    background-color: #C2EFD4;
+    height: 500px;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.Exclusive-offer-img img {
+    width: 400px;
+    height: auto;
+}
+
+.Exclusive-offer-h1 {
+    margin-top: 90px;
+    margin-left: 50px;
+}
+
+.seconed-text {
+    width: 500px;
+}
+
+.seconed-text p {
+    margin-top: 20px !important;
+    font-weight: 600 !important;
+    margin-top: 20px;
+    margin-left: 50px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: #224F34;
+
+}
+
+.group {
+    margin-left: 30px !important;
+    margin-top: 10px;
+    width: 339px;
+}
+
+.group img {
+    width: 110px;
+    height: auto;
+
+}
+
+#btn {
+    margin-top: -20px;
+    margin-left: 50px !important;
+}
+
+/* Designer Clothes For You */
+#heading-2 {
+    margin-left: -90px !important;
+}
+
+#heading-2 h4 {
+    margin-left: 440px !important;
+}
+
+#p-1 {
+    font-weight: 900 !important;
+    font-size: 24px;
+    color: rgb(50, 50, 50);
+    margin-left: 110px;
+}
+
+.text img {
+    width: 300px;
+    height: auto;
+    margin-left: 30px;
+}
+
+/* Feedback Corner */
+#Feedback-Corner h1 {
+    margin-top: 180px !important;
+    font-weight: 900 !important;
+    margin-left: 600px;
+    font-size: 50px;
+    color: #224F34;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+#text-card{
+    margin-top: 60px;
+    display: flex;justify-content: space-evenly;
+}
+
+#thirad-text{
+    border: 2px solid black;
+    width: 350px;
+    height: 250px;
+}
+
+#second-card{
+    background-color: #C2EFD4 !important;
+}
+
+#thirad-text p{
+    color: gray;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 12px;
+    font-weight: 200 !important;
+}
